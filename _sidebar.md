@@ -2,6 +2,8 @@
 
 - **Array**
   - [977. Squares of a Sorted Array](01-array/0977-squares-of-a-sorted-array.md)
+  - [383. Ransom Note](01-array/0383-ransom-note.md)
+  - [15. 3Sum](01-array/0015-3sum.md)
 
 - **Binary Search**
   - [704. Binary Search](02-binary-search/0704-binary-search.md)
@@ -23,4 +25,3 @@
   - [202. Happy Number](04-hash-table/0202-happy-number.md)
   - [1. Two Sum](04-hash-table/0001-two-sum.md)
   - [454. 4Sum II](04-hash-table/0454-four-sum-ii.md)
-  - [383. Ransom Note](04-hash-table/0383-ransom-note.md)

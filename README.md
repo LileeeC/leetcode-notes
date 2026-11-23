@@ -11,6 +11,8 @@
 
 ### Array（陣列）
 - [977. 有序陣列的平方 (Squares of a Sorted Array)](./01-array/0977-squares-of-a-sorted-array.md)
+- [383. 贖金信 (Ransom Note)](./01-array/0383-ransom-note.md)
+- [15. 三數之和 (3Sum)](./01-array/0015-3sum.md)
 
 ### Binary Search（二分搜尋）
 - [704. 二分搜尋 (Binary Search)](./02-binary-search/0704-binary-search.md)
@@ -32,4 +34,3 @@
 - [202. 快樂數 (Happy Number)](./04-hash-table/0202-happy-number.md)
 - [1. 兩數之和 (Two Sum)](./04-hash-table/0001-two-sum.md)
 - [454. 四數相加 II (4Sum II)](./04-hash-table/0454-four-sum-ii.md)
-- [383. 贖金信 (Ransom Note)](./04-hash-table/0383-ransom-note.md)
