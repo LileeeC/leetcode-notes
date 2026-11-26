@@ -25,3 +25,9 @@
   - [202. Happy Number](04-hash-table/0202-happy-number.md)
   - [1. Two Sum](04-hash-table/0001-two-sum.md)
   - [454. 4Sum II](04-hash-table/0454-four-sum-ii.md)
+
+- **String**
+  - [344. Reverse String](./05-strings/0344-reverse-string.md)
+  - [541. Reverse String II](./05-strings/0541-reverse-string-ii.md)
+  - [kama54. Replace Numbers](./05-strings/kama0054-replace-numbers.md)
+  - [151. Reverse Words in a String](./05-strings/0151-reverse-words-in-a-string.md)

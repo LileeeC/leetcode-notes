@@ -34,3 +34,9 @@
 - [202. 快樂數 (Happy Number)](./04-hash-table/0202-happy-number.md)
 - [1. 兩數之和 (Two Sum)](./04-hash-table/0001-two-sum.md)
 - [454. 四數相加 II (4Sum II)](./04-hash-table/0454-four-sum-ii.md)
+
+### String（字串）
+- [344. 反轉字串 (Reverse String)](./05-strings/0344-reverse-string.md)
+- [541. 反轉字串 II (Reverse String II)](./05-strings/0541-reverse-string-ii.md)
+- [kama54.替換數字 Replace Numbers](./05-strings/kama0054-replace-numbers.md)
+- [151. 反轉字串中的單字 (Reverse Words in a String)](./05-strings/0151-reverse-words-in-a-string.md)

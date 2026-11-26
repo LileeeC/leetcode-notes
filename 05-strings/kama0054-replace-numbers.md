@@ -15,7 +15,7 @@
 * **輸入限制**:
   - $1 \le \text{s.length} \lt 10000$
   - `s` 僅包含小寫英文字母與數字字元。
-* **特殊狀況 (Edge Cases)**:
+* **特殊狀況 (Edge Cases) **:
   - **全數字字串**: 例如 `s = "123"`，擴容後長度為原長度的 $6$ 倍（每個數字從 $1$ 格變 $6$ 格，淨增加 $5$ 格），輸出 `"numbernumbernumber"`。
   - **無數字字串**: 例如 `s = "abc"`，`count = 0`，擴容大小不變，原樣輸出 `"abc"`。
 
@@ -51,11 +51,11 @@
 
 ## 4. 易錯點與盲點總結 (Key Takeaways)
 * **為何必須先呼叫 `s.resize(...)`（省略會發生緩衝區溢位）**:
-  - C++ 的 `std::string` 透過下標 `s[idx]` 寫入時**不會自動擴容，也不會檢查邊界**。若未先 `resize` 撐大字串長度，直接往超出原 `s.size()` 的位置寫入會觸發 **Buffer Overflow（緩衝區溢位）與未定義行為（UB）**，輕則改壞相鄰記憶體或印出截斷亂碼（`cout << s` 只會輸出到原本的 `s.size()`），重則直接導致 `Segmentation Fault / Heap-Buffer-Overflow` 當機。
+  - C++ 的 `std::string` 透過下標 `s[idx]` 寫入時**不會自動擴容，也不會檢查邊界**。若未先 `resize` 撐大字串長度，直接往超出原 `s.size()` 的位置寫入會觸發 **Buffer Overflow（緩衝區溢位）與未定義行為（UB） **，輕則改壞相鄰記憶體或印出截斷亂碼（`cout << s` 只會輸出到原本的 `s.size()`），重則直接導致 `Segmentation Fault / Heap-Buffer-Overflow` 當機。
 * **為何要從後往前倒序寫入 `"rebmun"`**:
   - 因為 `sNewIndex` 是由右向左遞減移動（`sNewIndex--`），因此必須先寫入單字的最後一個字母 `'r'`，最後寫入 `'n'`，正向讀取時才會是正確的 `"number"`。
 * **同類型經典延伸題**:
-  - 此「計算最終長度 $\rightarrow$ 由後往前雙指標填充」技巧與 **LeetCode 88（Merge Sorted Array 合併兩個有序陣列）** 完全相通。
+  - 此「計算最終長度 $\rightarrow$ 由後往前雙指標填充」技巧與 **LeetCode 88（Merge Sorted Array 合併兩個有序陣列） ** 完全相通。
 
 ---
 

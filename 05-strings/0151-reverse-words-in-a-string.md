@@ -4,6 +4,7 @@
 - **標籤**：`Two Pointers` `String`
 - **刷題日期**：2026-11-26
 - **複習狀態**：🟢 原地快慢雙指標＋兩次反轉最佳解與 STL 寫法皆已掌握
+- **延伸練習**：[kama的右旋字符串](https://kamacoder.com/problempage.php?pid=1065)
 
 ---
 
@@ -17,7 +18,7 @@
   - $1 \le \text{s.length} \le 10^4$
   - `s` 包含英文字母（大小寫）、數字與空白 `' '`。
   - `s` 中至少包含一個單字。
-* **特殊狀況 (Edge Cases)**:
+* **特殊狀況 (Edge Cases) **:
   - **前後皆有多餘空白**: 例如 `s = "  hello world  "` $\rightarrow$ 輸出 `"world hello"`。
   - **單字間有多個連續空白**: 例如 `s = "a good   example"` $\rightarrow$ 輸出 `"example good a"`。
   - **結尾無空白的字串**: 例如 `s = "the sky is blue"`，手動掃描字串時容易在迴圈結束後漏掉最後一個單字。
