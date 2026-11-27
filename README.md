@@ -40,3 +40,5 @@
 - [541. 反轉字串 II (Reverse String II)](./05-strings/0541-reverse-string-ii.md)
 - [kama54.替換數字 Replace Numbers](./05-strings/kama0054-replace-numbers.md)
 - [151. 反轉字串中的單字 (Reverse Words in a String)](./05-strings/0151-reverse-words-in-a-string.md)
+- [28. Find The Index of the First Occurrence in a String](./05-strings/0028-find-the-id-of-the-first-occurrence-in-a-string.md)
+- [459. Repeated Substring Pattern](./05-strings/0459-repeated-substring-pattern.md)
