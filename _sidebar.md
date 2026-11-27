@@ -10,7 +10,7 @@
   - [2529. Maximum Count of Positive Integer and Negative Integer](02-binary-search/2529-max-count.md)
 
 - **Linked List**
-  - [📖 Linked List 總結](03-linked-list/README.md)
+  - [📖 Linked List 總結](03-linked-list/linked-list-summary.md)
   - [203. Remove Linked List Elements](03-linked-list/0203-remove-element.md)
   - [707. Design Linked List](03-linked-list/0707-design-linked-list.md)
   - [206. Reverse Linked List](03-linked-list/0206-reverse-linked-list.md)
@@ -27,9 +27,10 @@
   - [454. 4Sum II](04-hash-table/0454-four-sum-ii.md)
 
 - **String**
-  - [344. Reverse String](./05-strings/0344-reverse-string.md)
-  - [541. Reverse String II](./05-strings/0541-reverse-string-ii.md)
-  - [kama54. Replace Numbers](./05-strings/kama0054-replace-numbers.md)
-  - [151. Reverse Words in a String](./05-strings/0151-reverse-words-in-a-string.md)
-  - [28. Find The Index of the First Occurrence in a String](./05-strings/0028-find-the-id-of-the-first-occurrence-in-a-string.md)
-  - [459. Repeated Substring Pattern](./05-strings/0459-repeated-substring-pattern.md)
+  - [📖 String 總結](05-strings/string-summary.md)
+  - [344. Reverse String](05-strings/0344-reverse-string.md)
+  - [541. Reverse String II](05-strings/0541-reverse-string-ii.md)
+  - [kama54. Replace Numbers](05-strings/kama0054-replace-numbers.md)
+  - [151. Reverse Words in a String](05-strings/0151-reverse-words-in-a-string.md)
+  - [28. Find The Index of the First Occurrence in a String](05-strings/0028-find-the-id-of-the-first-occurrence-in-a-string.md)
+  - [459. Repeated Substring Pattern](05-strings/0459-repeated-substring-pattern.md)

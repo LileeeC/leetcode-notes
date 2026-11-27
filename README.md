@@ -19,7 +19,7 @@
 - [2529. 正整數和負整數的最大計數 (Maximum Count of Positive Integer and Negative Integer)](./02-binary-search/2529-max-count.md)
 
 ### Linked List（鏈結串列）
-- [📖 Linked List 總結](./03-linked-list/README.md)
+- [📖 Linked List 總結](./03-linked-list/linked-list-summary.md)
 - [203. 移除鏈結串列元素 (Remove Linked List Elements)](./03-linked-list/0203-remove-element.md)
 - [707. 設計鏈結串列 (Design Linked List)](./03-linked-list/0707-design-linked-list.md)
 - [206. 反轉鏈結串列 (Reverse Linked List)](./03-linked-list/0206-reverse-linked-list.md)
@@ -36,6 +36,7 @@
 - [454. 四數相加 II (4Sum II)](./04-hash-table/0454-four-sum-ii.md)
 
 ### String（字串）
+- [📖 String 總結](./05-strings/string-summary.md)
 - [344. 反轉字串 (Reverse String)](./05-strings/0344-reverse-string.md)
 - [541. 反轉字串 II (Reverse String II)](./05-strings/0541-reverse-string-ii.md)
 - [kama54.替換數字 Replace Numbers](./05-strings/kama0054-replace-numbers.md)
