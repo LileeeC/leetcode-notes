@@ -18,7 +18,7 @@
   - $1 \le \text{s.length} \le 10^4$
   - `s` 包含英文字母（大小寫）、數字與空白 `' '`。
   - `s` 中至少包含一個單字。
-* **特殊狀況 (Edge Cases) **:
+* **特殊狀況 (Edge Cases)**:
   - **前後皆有多餘空白**: 例如 `s = "  hello world  "` $\rightarrow$ 輸出 `"world hello"`。
   - **單字間有多個連續空白**: 例如 `s = "a good   example"` $\rightarrow$ 輸出 `"example good a"`。
   - **結尾無空白的字串**: 例如 `s = "the sky is blue"`，手動掃描字串時容易在迴圈結束後漏掉最後一個單字。
