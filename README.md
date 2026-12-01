@@ -43,3 +43,9 @@
 - [151. 反轉字串中的單字 (Reverse Words in a String)](./05-strings/0151-reverse-words-in-a-string.md)
 - [28. Find The Index of the First Occurrence in a String](./05-strings/0028-find-the-id-of-the-first-occurrence-in-a-string.md)
 - [459. Repeated Substring Pattern](./05-strings/0459-repeated-substring-pattern.md)
+
+### Stack and Queue
+- [232. Implement Queue using Stacks](./06-stack-and-queue/0232-implement-queue-using-stacks.md)
+- [225. Implement Stack using Queues](./06-stack-and-queue/0225-implement-stack-using-queues.md)
+- [20. Valid Parentheses](./06-stack-and-queue/0020-valid-parentheses.md)
+- [1047. Remove All Adjacent Duplicates In String](./06-stack-and-queue/1047-remove-all-adjacent-duplicates-in-string.md)
